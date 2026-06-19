@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Carros com For</title>
+</head>
+<body>
+
+    <h1>Modelos Disponíveis</h1>
+
+    <ul id="exibir-carros"></ul>
+
+    <script>
+        const carros = ["BMW", "Volvo", "Mercedes", "Fiat Strada", "Toyota Hilux", "Porsche"];
+
+        const containerLista = document.getElementById("exibir-carros");
+
+        for (let i = 0; i < carros.length; i++) {
+            
+            const itemLista = document.createElement("li");
+            
+            itemLista.textContent = carros[i];
+
+            containerLista.appendChild(itemLista);
+            
+        }
+    </script>
+
+</body>
+</html>
